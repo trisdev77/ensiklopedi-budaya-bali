@@ -42,7 +42,7 @@
             <nav aria-label="Navigasi biodata">
                 <a href="{{ route('profiles.hanggara') }}">Hanggara</a>
                 <a href="{{ route('profiles.gekya') }}">Gekya</a>
-                <a href="{{ route('profiles.anonim') }}">Anonim</a>
+                <a href="{{ route('profiles.trisna') }}">Trisna</a>
             </nav>
         </header>
 

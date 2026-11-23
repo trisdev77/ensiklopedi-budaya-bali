@@ -2,7 +2,7 @@
 
 use App\Http\Controllers\HanggaraController;
 use App\Http\Controllers\GekyaController;
-use App\Http\Controllers\AnonimController;
+use App\Http\Controllers\TrisnaController;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -10,9 +10,9 @@ use Illuminate\Support\Facades\Route;
 | Web Routes
 |--------------------------------------------------------------------------
 |
-| Here is where you can register web routes for your application. These
-| routes are loaded by the RouteServiceProvider and all of them will
-| be assigned to the "web" middleware group. Make something great!
+| Here is where you can register web routes for this application.
+| These routes are loaded by the RouteServiceProvider and all of them
+| will be assigned to the "web" middleware group. Make something great!
 |
 */
 
@@ -22,4 +22,4 @@ Route::get('/', function () {
 
 Route::get('/hanggara', [HanggaraController::class, 'index'])->name('profiles.hanggara');
 Route::get('/gekya', [GekyaController::class, 'index'])->name('profiles.gekya');
-Route::get('/anonim', [AnonimController::class, 'index'])->name('profiles.anonim');
+Route::get('/trisna', [TrisnaController::class, 'index'])->name('profiles.trisna');
